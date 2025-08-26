@@ -1,6 +1,8 @@
-//const DATA_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTp1LlW5tsWIyE7E5BGFiKHS2qBjzh8wGaZdR3EsQSzXVyxgq1hrh4y54KpkVHiL-4Moux0CA43c4nb/pub?output=csv";
-const DATA_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTp1LlW5tsWIyE7E5BGFiKHS2qBjzh8wGaZdR3EsQSzXVyxgq1hrh4y54KpkVHiL-4Moux0CA43c4nb/pub?output=csv";
-const IMAGE_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTp1LlW5tsWIyE7E5BGFiKHS2qBjzh8wGaZdR3EsQSzXVyxgq1hrh4y54KpkVHiL-4Moux0CA43c4nb/pub?gid=676833393&single=true&output=csv";
+const BASE_URL = "https://script.google.com/macros/s/AKfycbzAaTE6x0ZwxrpOG_U3gsHirnwGAeGD6-LpeMq6Jp1DeVtJnb0ROjqGIKwU0erY8agnQQ/exec"; // your web app URL
+
+const DATA_URL = `${BASE_URL}?sheet=Data`;
+const IMAGE_URL = `${BASE_URL}?sheet=Images`;
+const CATEGORY_URL = `${BASE_URL}?sheet=Categories`; // optional if you use Categories tab later
 
 let imageMap = {};
 
@@ -111,5 +113,6 @@ function groupBy(array, key) {
     return result;
   }, {});
 }
+
 
 
